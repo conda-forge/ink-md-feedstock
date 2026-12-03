@@ -1,5 +1,5 @@
 context:
-  version: "0.13.0"
+  version: "0.16.0"
 
 package:
   name: ink-md
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/borghei/ink/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: fc8162445248acc6c6bec637829d8f6140a6b969b6f9742f59e5f16baf28f75a
+  sha256: 9a2b94069591847eedfc80ffe1b5036869c1bcb195e85069bd160aba037ea6c5
 
 build:
   number: 0
